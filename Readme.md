@@ -1,6 +1,6 @@
-# Simple RAG
+# Simple RAG Document Assistant
 
-Simple RAG is a full-stack document question-answering application. It accepts PDF documents, extracts and chunks their text, creates embeddings, stores the chunks in Qdrant, and uses Google Gemini to answer questions grounded in the uploaded document.
+Simple RAG Document Assistant is a full-stack document question-answering application. It accepts PDF documents, extracts and chunks their text, creates embeddings, stores the chunks in Qdrant, and uses Google Gemini to answer questions grounded in the uploaded document.
 
 ## Features
 
